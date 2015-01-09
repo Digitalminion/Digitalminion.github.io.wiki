@@ -77,7 +77,7 @@ Note in the right panel the typical merge conflict syntax of the file:
 
 ```
 <<<<<<< HEAD
-A throwaway repo for a Git tutorial by Team Dynamite   [i.e. changes done on the current branch)
+A throwaway repo for a Git tutorial by Digital Minion  [i.e. changes done on the current branch)
 =======
 A throwaway experimental repo for a Git tutorial       [i.e. changes done on the branch being merged into the current branch]
 >>>>>>> experimental-test
